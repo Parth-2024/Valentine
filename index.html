@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be My Valentine?</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&family=Pacifico&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="background-container">
+        <!-- Floating hearts background pattern via CSS/Image -->
+    </div>
+
+    <!-- Music Control -->
+    <button id="musicBtn" class="music-btn">🔇</button>
+    <audio id="bgMusic" loop>
+        <source src="music.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <!-- Intro Overlay -->
+    <div id="intro-overlay" class="intro-overlay">
+        <div class="intro-content">
+            <h1 class="intro-text">I have a letter for you my the besttt😁💕...</h1>
+            <img src="envelope.png" alt="Love Letter" class="envelope-image">
+            <p class="click-hint">(Click to Open)</p>
+        </div>
+    </div>
+
+    <div class="main-container hidden">
+        <div class="card">
+            <img src="cupid.png" alt="Cute Cupid" class="floating-mascot cupid">
+            <div class="image-area">
+                <img src="bear.png" alt="Cute Bear with Heart" class="main-image">
+            </div>
+            <h1 class="title">Will you be my Valentine jaana😘?</h1>
+            <p class="subtitle">Please say yes! 🥺💖</p>
+
+            <div class="buttons">
+                <button id="yesBtn" class="btn yes-btn">Yes, I'd love to jaaan! 🥰</button>
+                <button id="noBtn" class="btn no-btn">No 😭</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Celebration Container -->
+    <div id="celebration" class="hidden">
+        <div class="celebration-content">
+            <h1>YAYYYY! I Love You forever my loveeeee! 🥹❤️</h1>
+            <p>Best Valentine Ever! 😆😘</p>
+            <div class="confetti-container"></div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
